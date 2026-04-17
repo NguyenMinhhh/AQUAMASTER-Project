@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { background-color: #fcfdfe; font-family: 'Be Vietnam Pro', sans-serif; color: #1e293b; }
+
+.main-wrapper { max-width: 1300px; margin: 0 auto; padding: 60px 20px; }
+
+.main-title {
+  text-align: center; font-family: 'Montserrat', sans-serif;
+  font-size: 3.2rem; font-weight: 900; color: #0f172a; margin-bottom: 40px;
+}
+
+/* SEARCH */
+.search-section { display: flex; justify-content: center; margin-bottom: 50px; }
+.search-wrapper {
+  position: relative; width: 100%; max-width: 700px;
+  border-bottom: 2px solid #e2e8f0; background: transparent !important;
+}
+.search-input {
+  width: 100%; padding: 15px 0; background: transparent !important;
+  border: none !important; outline: none !important;
+  font-size: 1.1rem; font-family: 'Be Vietnam Pro', sans-serif;
+}
+.fake-placeholder { position: absolute; left: 0; top: 50%; transform: translateY(-50%); display: flex; pointer-events: none; color: #94a3b8; }
+.dynamic-placeholder { margin-left: 8px; font-weight: 600; color: #64748b; }
+
+/* FILTER */
+.filter-panel { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.03); margin-bottom: 60px; border: 1px solid #f1f5f9; }
+.filter-group-row { display: flex; align-items: flex-end; gap: 20px; }
+.filter-item { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.filter-item label { font-size: 0.75rem; font-weight: 700; color: #64748b; text-transform: uppercase; }
+.filter-item select { padding: 12px; border-radius: 10px; border: 1px solid #e2e8f0; background: #f8fafc; font-family: 'Be Vietnam Pro', sans-serif; cursor: pointer; }
+
+/* NÚT KÍNH LÚP */
+.search-icon-btn.filter-btn {
+  background: #ffffff !important; border: 1px solid #e2e8f0 !important;
+  color: #334155 !important; width: 50px; height: 46px; border-radius: 10px;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05); transition: 0.2s; margin-bottom: 1px;
+}
+.search-icon-btn.filter-btn:hover { color: #2563eb; border-color: #2563eb; }
+
+/* RESULTS */
+.section-block { margin-bottom: 50px; } /* Tạo khoảng cách giữa các phần */
+.section-title { font-family: 'Montserrat', sans-serif; font-size: 1.6rem; font-weight: 700; margin-bottom: 30px; border-left: 5px solid #2563eb; padding-left: 15px; }
+.species-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 30px; }
+.species-card { background: white; border-radius: 20px; padding: 25px; border: 1px solid #f1f5f9; aspect-ratio: 1/1; display: flex; flex-direction: column; justify-content: space-between; transition: 0.3s; }
+.species-card:hover { transform: translateY(-8px); border-color: #2563eb; box-shadow: 0 15px 30px rgba(0,0,0,0.06); }
+.category-tag { background: #f8fafc; color: #64748b; padding: 6px 12px; border-radius: 8px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; border: 1px solid #e2e8f0; width: fit-content; }
+.card-info h3 { font-family: 'Montserrat', sans-serif; font-size: 1.3rem; }
+.card-link { text-decoration: none; color: inherit; }
